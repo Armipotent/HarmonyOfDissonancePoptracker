@@ -41,7 +41,7 @@
             "@SkyWalkwayBAboveLegionSaint",
             "@SkyWalkwayBLegionSaintChamber",
             "@SkyWalkwayBSaveRoom",
-            "@SkyWalkwayBHallOfMirrorsEntrance"
+            "@SkyWalkwayBHallOfMirrorsEntrance,$jump"
         ]
     },
     {
